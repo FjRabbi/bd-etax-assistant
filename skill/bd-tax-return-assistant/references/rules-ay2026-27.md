@@ -9,9 +9,9 @@ Verify against the portal each year; the portal's computation is final.
 ## Deadlines (Finance Act 2026, year-round filing)
 | Filed | Effect |
 |---|---|
-| 1 Jul - 30 Sep | Rebate: 5% of tax payable, max Tk 25,000 |
-| 1 Oct - 31 Dec | No rebate, no extra tax |
-| From 1 Jan | Extra tax (reported as 2% or Tk 3,000); filing allowed to 30 Jun |
+| 1 Jul - 30 Sep 2026 | Rebate: 5% of tax payable, max Tk 25,000 |
+| 1 Oct 2026 - 31 Jan 2027 | No rebate, no extra tax *(extended from 31 Dec 2026 by NBR order dated 31 Dec 2026 under Section 334)* |
+| From 1 Feb 2027 | Extra tax (2% or Tk 3,000 min through 31 Mar; 5% or Tk 5,000 min Apr-Jun); filing allowed to 30 Jun 2027 |
 
 ## Tax rates (as computed by the portal for AY 2026-27)
 | Slab | Rate |

@@ -26,7 +26,7 @@
 
 **Why is my NID a different number?** The portal uses the 10-digit smart NID; the 17-digit old NID is the same person. Check the smart card.
 
-**Missed the deadline?** File anyway; extra tax applies after 31 Dec; earlier years go through the circle or a practitioner.
+**Missed the deadline?** File anyway; for AY 2026-27 NBR extended the no-extra-tax deadline from 31 Dec 2026 to 31 Jan 2027 (extra tax applies from 1 Feb 2027); earlier years go through the circle or a practitioner.
 
 **What do I need to keep?** Salary certificate, bank/DPS/FDR statements and tax certificates, fund certificates, deeds, donation/zakat receipts, challans, acknowledgements.
 
