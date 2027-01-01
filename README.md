@@ -91,7 +91,7 @@ Tax & Payment page is the final calculation. You may answer in Bangla if I write
 
 | Topic | Rule |
 |---|---|
-| ⏰ When to file | 1 Jul-30 Sep: **5% rebate** (max Tk 25,000) · 1 Oct-31 Dec: no extra tax · from 1 Jan: **extra tax** |
+| ⏰ When to file | 1 Jul-30 Sep: **5% rebate** (max Tk 25,000) · 1 Oct-31 Jan 2027 *(extended from 31 Dec by NBR on 31 Dec 2026)*: no extra tax · from 1 Feb 2027: **extra tax** |
 | 💸 Tax-free income | First **Tk 4,00,000** (higher for women, 65+, disabled, third gender, freedom fighters) |
 | 📈 Slabs (as the portal computes) | 10% next 3 lakh · 15% next 4 lakh · then 20%, 25%, 30% |
 | 💼 Salary exemption | Lower of **1/3 of salary** or **Tk 5,00,000**, covering all allowances |
